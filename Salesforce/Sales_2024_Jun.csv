@@ -1,0 +1,140 @@
+OrderID,Date,Customer,Category,Product,Quantity,Price,Revenue
+5000,2024-06-01,Rahul,Grocery,Product A,2,609,1218
+5001,2024-06-02,Amit,Home Decor,Product A,8,586,4688
+5002,2024-06-03,Rahul,Grocery,Product C,7,300,2100
+5003,2024-06-04,Rahul,Clothing,Product B,4,361,1444
+5004,2024-06-05,Amit,Clothing,Product D,8,316,2528
+5005,2024-06-06,Sneha,Beauty,Product C,3,293,879
+5006,2024-06-07,Neha,Electronics,Product D,9,112,1008
+5007,2024-06-08,Anjali,Home Decor,Product D,4,229,916
+5008,2024-06-09,Rahul,Grocery,Product A,6,189,1134
+5009,2024-06-10,Karan,Home Decor,Product B,2,1402,2804
+5010,2024-06-11,Priya,Home Decor,Product D,8,1451,11608
+5011,2024-06-12,Neha,Beauty,Product D,1,346,346
+5012,2024-06-13,Sneha,Home Decor,Product D,2,814,1628
+5013,2024-06-14,Rahul,Grocery,Product D,2,145,290
+5014,2024-06-15,Karan,Grocery,Product A,5,567,2835
+5015,2024-06-16,Neha,Electronics,Product A,9,640,5760
+5016,2024-06-17,Amit,Grocery,Product D,4,700,2800
+5017,2024-06-18,Amit,Home Decor,Product C,7,964,6748
+5018,2024-06-19,Neha,Electronics,Product B,8,695,5560
+5019,2024-06-20,Priya,Home Decor,Product D,6,557,3342
+5020,2024-06-21,Neha,Beauty,Product D,4,348,1392
+5021,2024-06-22,Neha,Beauty,Product D,9,270,2430
+5022,2024-06-23,Karan,Clothing,Product A,1,1361,1361
+5023,2024-06-24,Karan,Electronics,Product C,3,440,1320
+5024,2024-06-25,Amit,Grocery,Product B,5,1395,6975
+5025,2024-06-26,Anjali,Home Decor,Product D,1,978,978
+5026,2024-06-27,Sneha,Electronics,Product B,9,876,7884
+5027,2024-06-28,Priya,Home Decor,Product B,1,1207,1207
+5028,2024-06-29,Sneha,Home Decor,Product B,2,431,862
+5029,2024-06-30,Amit,Home Decor,Product C,2,180,360
+5030,2024-07-01,Vikas,Home Decor,Product C,3,983,2949
+5031,2024-07-02,Sneha,Electronics,Product C,6,1398,8388
+5032,2024-07-03,Karan,Electronics,Product C,5,609,3045
+5033,2024-07-04,Priya,Beauty,Product C,9,182,1638
+5034,2024-07-05,Sneha,Clothing,Product D,8,1245,9960
+5035,2024-07-06,Amit,Electronics,Product B,1,391,391
+5036,2024-07-07,Amit,Electronics,Product A,8,394,3152
+5037,2024-07-08,Rahul,Clothing,Product B,9,665,5985
+5038,2024-07-09,Amit,Clothing,Product C,1,1174,1174
+5039,2024-07-10,Priya,Home Decor,Product D,6,1230,7380
+5040,2024-07-11,Amit,Grocery,Product C,7,299,2093
+5041,2024-07-12,Rahul,Electronics,Product D,1,769,769
+5042,2024-07-13,Amit,Clothing,Product C,6,1315,7890
+5043,2024-07-14,Anjali,Electronics,Product D,3,665,1995
+5044,2024-07-15,Sneha,Beauty,Product C,8,1445,11560
+5045,2024-07-16,Amit,Electronics,Product B,9,1483,13347
+5046,2024-07-17,Anjali,Electronics,Product C,4,1469,5876
+5047,2024-07-18,Neha,Clothing,Product D,3,541,1623
+5048,2024-07-19,Sneha,Beauty,Product A,3,931,2793
+5049,2024-07-20,Neha,Home Decor,Product A,4,231,924
+5050,2024-07-21,Neha,Home Decor,Product D,3,680,2040
+5051,2024-07-22,Rahul,Electronics,Product D,6,382,2292
+5052,2024-07-23,Priya,Home Decor,Product C,3,702,2106
+5053,2024-07-24,Sneha,Electronics,Product A,6,123,738
+5054,2024-07-25,Anjali,Electronics,Product A,5,1292,6460
+5055,2024-07-26,Anjali,Clothing,Product C,2,1281,2562
+5056,2024-07-27,Sneha,Home Decor,Product B,5,597,2985
+5057,2024-07-28,Priya,Electronics,Product A,4,845,3380
+5058,2024-07-29,Priya,Grocery,Product C,9,727,6543
+5059,2024-07-30,Anjali,Beauty,Product B,6,354,2124
+5060,2024-07-31,Neha,Electronics,Product D,5,1284,6420
+5061,2024-08-01,Priya,Home Decor,Product D,7,1035,7245
+5062,2024-08-02,Priya,Beauty,Product B,8,1098,8784
+5063,2024-08-03,Priya,Grocery,Product A,6,1315,7890
+5064,2024-08-04,Karan,Grocery,Product C,3,379,1137
+5065,2024-08-05,Karan,Grocery,Product A,2,930,1860
+5066,2024-08-06,Karan,Electronics,Product A,3,817,2451
+5067,2024-08-07,Karan,Electronics,Product B,7,551,3857
+5068,2024-08-08,Amit,Electronics,Product D,6,892,5352
+5069,2024-08-09,Amit,Home Decor,Product B,9,911,8199
+5070,2024-08-10,Neha,Beauty,Product D,8,511,4088
+5071,2024-08-11,Neha,Beauty,Product B,5,734,3670
+5072,2024-08-12,Priya,Electronics,Product C,2,121,242
+5073,2024-08-13,Amit,Home Decor,Product B,1,1199,1199
+5074,2024-08-14,Amit,Beauty,Product A,3,434,1302
+5075,2024-08-15,Karan,Electronics,Product C,8,363,2904
+5076,2024-08-16,Rahul,Beauty,Product A,9,1368,12312
+5077,2024-08-17,Vikas,Electronics,Product A,7,707,4949
+5078,2024-08-18,Anjali,Home Decor,Product A,3,1481,4443
+5079,2024-08-19,Sneha,Grocery,Product D,5,880,4400
+5080,2024-08-20,Rahul,Electronics,Product C,8,651,5208
+5081,2024-08-21,Priya,Beauty,Product D,3,147,441
+5082,2024-08-22,Priya,Beauty,Product B,8,855,6840
+5083,2024-08-23,Rahul,Home Decor,Product A,4,418,1672
+5084,2024-08-24,Amit,Home Decor,Product B,8,187,1496
+5085,2024-08-25,Sneha,Beauty,Product D,6,1355,8130
+5086,2024-08-26,Amit,Grocery,Product C,5,742,3710
+5087,2024-08-27,Priya,Clothing,Product A,2,1427,2854
+5088,2024-08-28,Karan,Electronics,Product C,7,1417,9919
+5089,2024-08-29,Rahul,Clothing,Product B,2,749,1498
+5090,2024-08-30,Sneha,Beauty,Product C,5,1458,7290
+5091,2024-08-31,Sneha,Electronics,Product C,7,469,3283
+5092,2024-09-01,Neha,Electronics,Product D,5,355,1775
+5093,2024-09-02,Sneha,Electronics,Product B,2,806,1612
+5094,2024-09-03,Priya,Home Decor,Product C,3,839,2517
+5095,2024-09-04,Priya,Grocery,Product B,5,504,2520
+5096,2024-09-05,Anjali,Beauty,Product B,4,1054,4216
+5097,2024-09-06,Amit,Home Decor,Product A,4,472,1888
+5098,2024-09-07,Vikas,Beauty,Product C,8,584,4672
+5099,2024-09-08,Vikas,Beauty,Product C,2,886,1772
+5100,2024-09-09,Karan,Beauty,Product D,6,913,5478
+5101,2024-09-10,Karan,Clothing,Product B,6,752,4512
+5102,2024-09-11,Neha,Electronics,Product A,1,855,855
+5103,2024-09-12,Rahul,Electronics,Product A,1,701,701
+5104,2024-09-13,Rahul,Clothing,Product A,9,755,6795
+5105,2024-09-14,Neha,Electronics,Product C,7,444,3108
+5106,2024-09-15,Sneha,Grocery,Product C,4,127,508
+5107,2024-09-16,Karan,Clothing,Product A,2,1284,2568
+5108,2024-09-17,Priya,Beauty,Product A,8,980,7840
+5109,2024-09-18,Sneha,Beauty,Product B,1,1041,1041
+5110,2024-09-19,Rahul,Home Decor,Product B,6,1066,6396
+5111,2024-09-20,Vikas,Electronics,Product C,1,973,973
+5112,2024-09-21,Sneha,Electronics,Product D,9,307,2763
+5113,2024-09-22,Neha,Beauty,Product D,2,467,934
+5114,2024-09-23,Neha,Beauty,Product C,8,1361,10888
+5115,2024-09-24,Priya,Clothing,Product D,7,1021,7147
+5116,2024-09-25,Vikas,Electronics,Product A,3,1454,4362
+5117,2024-09-26,Vikas,Grocery,Product D,2,933,1866
+5118,2024-09-27,Amit,Beauty,Product A,7,498,3486
+5119,2024-09-28,Anjali,Electronics,Product C,7,620,4340
+5120,2024-09-29,Priya,Beauty,Product A,3,1473,4419
+5121,2024-09-30,Amit,Clothing,Product A,3,1056,3168
+5122,2024-10-01,Priya,Clothing,Product B,8,1372,10976
+5123,2024-10-02,Karan,Beauty,Product B,6,169,1014
+5124,2024-10-03,Sneha,Beauty,Product C,1,487,487
+5125,2024-10-04,Vikas,Grocery,Product C,9,1381,12429
+5126,2024-10-05,Karan,Grocery,Product C,6,199,1194
+5127,2024-10-06,Anjali,Beauty,Product A,3,522,1566
+5128,2024-10-07,Vikas,Beauty,Product D,2,600,1200
+5129,2024-10-08,Neha,Clothing,Product B,4,284,1136
+5130,2024-10-09,Karan,Home Decor,Product A,2,1066,2132
+5131,2024-10-10,Vikas,Electronics,Product D,6,1318,7908
+5132,2024-10-11,Priya,Clothing,Product B,9,305,2745
+5133,2024-10-12,Anjali,Electronics,Product A,2,584,1168
+5134,2024-10-13,Neha,Clothing,Product A,2,1484,2968
+5135,2024-10-14,Neha,Grocery,Product D,3,740,2220
+5136,2024-10-15,Sneha,Grocery,Product B,9,507,4563
+5137,2024-10-16,Priya,Beauty,Product D,9,1060,9540
+5138,2024-10-17,Priya,Beauty,Product C,6,602,3612
